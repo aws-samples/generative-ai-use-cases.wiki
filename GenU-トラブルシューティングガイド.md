@@ -376,6 +376,10 @@ CDKToolkit スタックを削除したものの、過去の Amazon S3 バケッ�
 
 `cdk-hnb659fds-assets-[アカウントID]-[リージョン]` の Amazon S3 バケットを削除した後、再度 bootstrap 作業を実施してください。
 
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 &nbsp;
 
 ### 設定変更による、異なるリージョンの残存スタックの削除方法
@@ -399,6 +403,10 @@ CloudFrontWafStack や ApplicationInferenceProfileStack 等の、異なるリー
 npm -w packages/cdk run cdk list
 ```
 2. 残存スタックがデプロイ対象でない場合は、AWS マネジメントコンソール等でスタックを削除します。
+
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
 
 &nbsp;
 
@@ -446,6 +454,10 @@ npm -w packages/cdk run cdk list
     2. デプロイを実施します。
 
 5.  [cdk.json](https://github.com/aws-samples/generative-ai-use-cases/blob/main/packages/cdk/cdk.json) または [parameter.ts](https://github.com/aws-samples/generative-ai-use-cases/blob/main/packages/cdk/parameter.ts) で AWS WAF 関連の設定を元に戻し、再度デプロイを実施します。
+
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
 
 &nbsp;
 
@@ -495,6 +507,10 @@ npm -w packages/cdk run cdk list
 4. デプロイ対象にエラーが発生した ApplicationInferenceProfileStack[リージョン] スタックが表示されない場合は AWS マネジメントコンソール等でスタックを削除します。
 5. 再度デプロイを実施します。
 
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 &nbsp;
 
 ### GenU 閉域モードの VPC サブネットの構成を変更したが反映されず、エラーが発生
@@ -524,6 +540,10 @@ ValidationError: Cannot create a VPC Endpoint with no subnets
 
 2. デプロイを実施します。
 
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 &nbsp;
 
 ### スタックが `UPDATE_ROLLBACK_FAILED` 状態のため更新できないエラーが発生
@@ -546,6 +566,10 @@ failed: ValidationError: Stack:[スタック ID] is in UPDATE_ROLLBACK_FAILED st
 **解決方法**
 
 AWS re:Post「[CloudFormation スタックが UPDATE_ROLLBACK_FAILED 状態で停止している場合に、回復する方法を教えてください。](https://repost.aws/ja/knowledge-center/cloudformation-update-rollback-failed)」に記載されている手順で、エラーが発生したリソースをスキップしてロールバックを完了させます。
+
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
 
 &nbsp;
 
@@ -573,6 +597,10 @@ AWS CDK では bootstrap 作業時に CDKToolkit スタックで作成した AWS
 
 AWS re:Post「[AWS CloudFormation スタックを更新または削除する際に発生する「ロール [role_arn] が無効であるか、または引き受けることができません」というエラーを解決するにはどうすればよいですか?](https://repost.aws/ja/knowledge-center/cloudformation-role-arn-error)」に記載されている手順で、一時的に AWS IAM ロールを作成してスタックを削除します。
 
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 &nbsp;
 
 ### スタックが `DELETE_FAILED` 状態になりスタックの削除が完了しない
@@ -585,6 +613,11 @@ AWS re:Post「[AWS CloudFormation スタックを更新または削除する際�
 **解決方法**
 
 AWS re:Post「[CloudFormation スタックが DELETE_FAILED ステータスから移行しない場合の削除方法を教えてください。](https://repost.aws/ja/knowledge-center/cloudformation-stack-delete-failed)」に記載されている手順で、削除に失敗したリソースを残してスタックを削除します。
+
+引き続き解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 
 &nbsp;
 
@@ -610,9 +643,13 @@ CloudFormation did not receive a response from your Custom Resource. Please chec
 
 AWS re:Post「[AWS CloudFormation のカスタムリソースに関する障害をトラブルシューティングする方法を教えてください。](https://repost.aws/ja/knowledge-center/cfn-troubleshoot-custom-resource-failures)」に記載されている手順で、Lambda関数のログを参照します。
 
+引き続き原因が特定できない場合または解決できない場合は、[AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報](https://github.com/aws-samples/generative-ai-use-cases/wiki/GenU-%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AC%E3%82%A4%E3%83%89#aws-cdk-%E3%81%A7%E6%8A%80%E8%A1%93%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%AB%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AE%E9%9A%9B%E3%81%AB%E3%81%94%E6%8F%90%E4%BE%9B%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%9F%E3%81%84%E6%83%85%E5%A0%B1) をもとに技術サポートへお問い合わせください。
+
+※ 担当エンジニアによっては、追加でお客様リソースの提供を依頼する場合があります。
+
 &nbsp;
 
-### AWS CDK で技術サポートにお問い合わせの際にご提供いただきたい情報
+### AWS CDK で技術サポートへお問い合わせの際にご提供いただきたい情報
 
 cdk コマンドを実行した際に原因を特定できない問題が発生する場合は、技術サポートに以下の情報をもとにお問い合わせください。
 
